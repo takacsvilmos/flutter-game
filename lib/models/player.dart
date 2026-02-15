@@ -1,8 +1,12 @@
+import 'package:flutter_application_test/models/perk.dart';
+
 class Player {
   String name;
-  int _level = 0;
+  int _level = 1;
+  final List<Perk> _perksList = [];
 
   int get level => _level;
+  List<Perk> get perksList => _perksList;
 
   Player({required this.name});
 
@@ -11,6 +15,6 @@ class Player {
   }
 
   void resetPlayerLevel() {
-    _level = 0;
+    _level = 1;
   }
 }
